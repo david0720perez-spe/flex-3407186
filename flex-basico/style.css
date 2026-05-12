@@ -11,3 +11,20 @@ body{
 h1{
     font-size: 24px;
 }
+.continer{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-evenly ;
+    margin: 20px;
+    width: 80%;
+    height: 80%;
+    border: black solid 3px;
+}
+.item{
+    display: block;
+    width: 200px;
+    height: 100px;
+    background-color: #3498db;
+    border: black solid 1px;
+}
